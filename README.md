@@ -2,7 +2,9 @@ Create a base folder under /home to hold a WordPress + MySQL Docker stack, with 
 
 
 sudo mkdir -p /home/aplikasi
+
 sudo mkdir -p /home/aplikasi/mysql_data
+
 sudo mkdir -p /home/aplikasi/wordpress
 
 
